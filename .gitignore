@@ -1,0 +1,5 @@
+# Este repositório é só a documentação (README) do projeto.
+# Cada subpasta abaixo já tem seu próprio controle de versão.
+*
+!.gitignore
+!README.md
